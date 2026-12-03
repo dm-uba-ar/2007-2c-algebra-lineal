@@ -1,0 +1,21 @@
+.contentbold
+{ font-family: Verdana;
+  font-weight: bold;
+  color: #000033;
+  font-size: 12px;
+  text-align: center;
+  border-width: 3pt;
+  border-color: #004040;
+  bgcolor: #004040;
+  width: 100%;
+}
+
+.fondoteo
+{ background-color: #8B7D6B;
+}
+
+.fondoprac
+{ background-color: #CDC8B1;
+}
+
+ 
